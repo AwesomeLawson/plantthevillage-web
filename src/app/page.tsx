@@ -1,66 +1,55 @@
-import Image from "next/image";
+import Link from "next/link";
 import styles from "./page.module.css";
 
 export default function Home() {
   return (
     <div className={styles.page}>
-      <main className={styles.main}>
-        <Image
-          className={styles.logo}
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className={styles.intro}>
-          <h1>To get started, edit the page.tsx file.</h1>
-          <p>
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className={styles.ctas}>
-          <a
-            className={styles.primary}
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className={styles.logo}
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className={styles.secondary}
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
+      <section className={styles.hero}>
+        <h1 className={styles.title}>Plant the Village</h1>
+        <p className={styles.subtitle}>
+          A manifesto for rooted living. Growing food, building community, and
+          restoring our connection to the land.
+        </p>
+      </section>
+
+      <hr className={styles.divider} />
+
+      <section className={styles.manifesto}>
+        <p>
+          We have wandered far from the soil. Generations ago, every community
+          knew how to feed itself. Gardens lined the yards, orchards anchored the
+          neighborhoods, and the act of growing was as ordinary as breathing.
+          Somewhere along the way, we traded that for convenience&mdash;and lost
+          something essential in the exchange.
+        </p>
+        <p>
+          Plant the Village is a call to return. Not backward, but downward:
+          into the dirt, into the roots, into the quiet work that sustains
+          everything above. It begins with a single act&mdash;putting a seed in
+          the ground&mdash;and grows into something larger: a network of people
+          who believe that a planted village is a resilient village.
+        </p>
+        <p>
+          We plant not just for harvest, but for connection. A shared garden is a
+          commons. A fruit tree on a street corner is an invitation. When we grow
+          food together, we remember how to be neighbors. We slow down. We show
+          up. We tend to something beyond ourselves.
+        </p>
+        <p>
+          This is not a program or a product. It is a practice. Start where you
+          are. Plant what grows. Share what you can. The village is not a place
+          you find&mdash;it is a place you grow.
+        </p>
+      </section>
+
+      <nav className={styles.nav}>
+        <Link href="/principles" className={styles.navLink}>
+          Principles
+        </Link>
+        <Link href="/get-started" className={styles.navLink}>
+          Get Started
+        </Link>
+      </nav>
     </div>
   );
 }
