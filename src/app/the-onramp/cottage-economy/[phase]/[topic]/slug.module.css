@@ -1,0 +1,41 @@
+.page {
+  max-width: 720px;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 500;
+  color: var(--text);
+  margin-bottom: 1rem;
+}
+
+.overview {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--text);
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.section {
+  margin-bottom: 1.75rem;
+}
+
+.sectionHeading {
+  font-size: 0.78rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+  margin-bottom: 0.6rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.sectionBody {
+  font-size: 0.9rem;
+  line-height: 1.75;
+  color: var(--text);
+  margin: 0;
+}

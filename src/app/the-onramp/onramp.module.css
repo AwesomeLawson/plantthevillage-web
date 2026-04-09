@@ -1,0 +1,44 @@
+.onrampRoot {
+  --surface: #f8f7f4;
+  --border: #e5e3de;
+  --accent-skills: #1D9E75;
+  --accent-community: #D97706;
+  --accent-soft: #E05A4E;
+  --accent-resources: #6B7280;
+  --accent-cottage: #7C3AED;   /* purple — cottage economy */
+  --accent-health: #16A34A;    /* green — health */
+  --bg: #ffffff;
+  --text: #2d2d2d;
+  --muted: #6b6b6b;
+  --font-sans: var(--font-inter), system-ui, -apple-system, sans-serif;
+  /* Offset the onramp sidebar below the root Nav (56px) */
+  --sidebar-top: 56px;
+
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--text);
+  background: var(--bg);
+}
+
+/* Centered two-column layout: sidebar + content as a unit */
+.wrapper {
+  max-width: 980px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  min-height: calc(100vh - 56px);
+}
+
+.main {
+  flex: 1;
+  min-width: 0;
+  padding: 2.5rem 2rem 4rem;
+  max-width: 720px;
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: 1.5rem 1.25rem 3rem;
+  }
+}

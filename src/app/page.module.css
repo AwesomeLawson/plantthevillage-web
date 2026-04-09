@@ -1,94 +1,107 @@
-.page {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  min-height: 100vh;
-  padding: 0 24px;
+.main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 4rem 2rem 6rem;
 }
 
-.hero {
-  max-width: 640px;
-  width: 100%;
-  padding: 120px 0 80px;
+/* ── Header ─────────────────────────────────────────────── */
+
+.header {
   text-align: center;
+  margin-bottom: 3.5rem;
+}
+
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 1rem;
 }
 
 .title {
-  font-size: 3rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 6vw, 3.6rem);
   font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -1.5px;
-  margin-bottom: 24px;
+  line-height: 1.15;
+  letter-spacing: -0.01em;
   color: var(--foreground);
+  margin-bottom: 1rem;
 }
 
 .subtitle {
-  font-size: 1.25rem;
+  font-family: var(--font-display);
+  font-size: clamp(1rem, 2.5vw, 1.2rem);
+  font-style: italic;
   color: var(--muted);
-  line-height: 1.8;
-  max-width: 480px;
-  margin: 0 auto;
+  line-height: 1.55;
+  margin-bottom: 1.25rem;
 }
 
-.divider {
-  width: 48px;
-  height: 2px;
-  background: var(--accent);
+.byline {
+  font-family: var(--font-sans);
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.rule {
   border: none;
-  margin: 0 auto 80px;
+  border-top: 1px solid var(--border);
+  margin: 2rem auto 0;
+  width: 120px;
 }
 
-.manifesto {
-  max-width: 640px;
-  width: 100%;
-  padding-bottom: 80px;
-}
+/* ── Prose ───────────────────────────────────────────────── */
 
-.manifesto p {
+.prose {
+  font-family: var(--font-body), Georgia, serif;
   font-size: 1.125rem;
-  line-height: 1.9;
-  margin-bottom: 1.5em;
+  line-height: 1.85;
   color: var(--foreground);
 }
 
-.manifesto p:last-child {
-  margin-bottom: 0;
+.prose h2 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  margin-top: 3rem;
+  margin-bottom: 1rem;
+  color: var(--foreground);
 }
 
-.nav {
-  max-width: 640px;
-  width: 100%;
-  display: flex;
-  gap: 24px;
-  padding: 40px 0;
-  border-top: 1px solid var(--border);
-  margin-bottom: 80px;
+.prose p {
+  margin-bottom: 1.4rem;
 }
 
-.navLink {
-  font-size: 1rem;
-  font-weight: 500;
+/* Drop cap on first paragraph after each section heading */
+.prose h2 + p::first-letter {
+  font-family: var(--font-display);
+  font-size: 3.4em;
+  font-weight: 700;
+  float: left;
+  line-height: 0.8;
+  margin-right: 0.08em;
+  margin-top: 0.08em;
+  color: var(--accent);
+}
+
+.prose strong {
+  font-weight: 600;
+}
+
+.prose em {
+  font-style: italic;
 }
 
 @media (max-width: 600px) {
-  .hero {
-    padding: 80px 0 60px;
+  .main {
+    padding: 2.5rem 1.25rem 4rem;
   }
 
-  .title {
-    font-size: 2.25rem;
-  }
-
-  .subtitle {
-    font-size: 1.1rem;
-  }
-
-  .divider {
-    margin-bottom: 60px;
-  }
-
-  .nav {
-    flex-direction: column;
-    gap: 16px;
+  .prose h2 + p::first-letter {
+    font-size: 2.8em;
   }
 }

@@ -1,0 +1,46 @@
+import { notFound } from 'next/navigation';
+import Breadcrumb from '@/components/onramp/Breadcrumb';
+import RelatedChips from '@/components/onramp/RelatedChips';
+import { healthPages, getHealthPage } from '@/data/health';
+import styles from './slug.module.css';
+
+type Props = { params: Promise<{ phase: string; topic: string }> };
+
+const phaseLabels: Record<string, string> = {
+  'phase-1': 'Phase 1: Household preparedness',
+  'phase-2': 'Phase 2: Deeper preparation',
+};
+
+export async function generateStaticParams() {
+  return healthPages.map((p) => ({ phase: p.phase, topic: p.topic }));
+}
+
+export default async function HealthTopicPage({ params }: Props) {
+  const { phase, topic } = await params;
+  const page = getHealthPage(phase, topic);
+  if (!page) notFound();
+
+  const phaseLabel = phaseLabels[phase] ?? phase;
+
+  return (
+    <article className={styles.page}>
+      <Breadcrumb items={[
+        { label: 'The Onramp', href: '/the-onramp' },
+        { label: 'Health', href: '/the-onramp/health' },
+        { label: phaseLabel, href: `/the-onramp/health/${phase}` },
+        { label: page.title },
+      ]} />
+      <h1 className={styles.title}>{page.title}</h1>
+      <p className={styles.overview}>{page.overview}</p>
+
+      {page.sections.map((section) => (
+        <section key={section.heading} className={styles.section}>
+          <h2 className={styles.sectionHeading}>{section.heading}</h2>
+          <p className={styles.sectionBody}>{section.body}</p>
+        </section>
+      ))}
+
+      <RelatedChips items={page.related} />
+    </article>
+  );
+}

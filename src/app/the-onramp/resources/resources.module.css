@@ -1,0 +1,54 @@
+.page {
+  max-width: 720px;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+  color: var(--text);
+}
+
+.lead {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.card {
+  display: block;
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent-resources);
+  border-radius: 0 6px 6px 0;
+  text-decoration: none;
+  transition: box-shadow 0.15s;
+}
+
+.card:hover {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  text-decoration: none;
+}
+
+.cardTitle {
+  display: block;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--accent-resources);
+  margin-bottom: 0.3rem;
+}
+
+.excerpt {
+  font-size: 0.83rem;
+  color: var(--muted);
+  line-height: 1.55;
+  margin: 0;
+}

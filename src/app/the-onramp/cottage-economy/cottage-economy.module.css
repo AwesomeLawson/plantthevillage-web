@@ -1,0 +1,73 @@
+.page {
+  max-width: 720px;
+}
+
+.title {
+  font-size: 1.6rem;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+  color: var(--text);
+}
+
+.lead {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin-bottom: 2rem;
+}
+
+.phases {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.phaseBlock {
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 1.1rem 1.25rem;
+  background: var(--surface);
+}
+
+.phaseHeading {
+  display: block;
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--accent-cottage);
+  margin-bottom: 0.5rem;
+  text-decoration: none;
+}
+
+.phaseHeading:hover {
+  text-decoration: underline;
+}
+
+.phaseDesc {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 0 0 0.75rem;
+}
+
+.topicList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.topicLink {
+  display: inline-block;
+  padding: 4px 12px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 9999px;
+  font-size: 0.82rem;
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color 0.15s, color 0.15s;
+}
+
+.topicLink:hover {
+  border-color: var(--accent-cottage);
+  color: var(--accent-cottage);
+}

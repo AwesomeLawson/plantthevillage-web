@@ -1,0 +1,47 @@
+.page {
+  max-width: 720px;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+  color: var(--text);
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.card {
+  display: block;
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--accent-health);
+  border-radius: 0 6px 6px 0;
+  text-decoration: none;
+  transition: box-shadow 0.15s;
+}
+
+.card:hover {
+  box-shadow: 0 2px 10px rgba(0,0,0,0.06);
+  text-decoration: none;
+}
+
+.cardTitle {
+  display: block;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--accent-health);
+  margin-bottom: 0.3rem;
+}
+
+.excerpt {
+  font-size: 0.83rem;
+  color: var(--muted);
+  line-height: 1.55;
+  margin: 0;
+}

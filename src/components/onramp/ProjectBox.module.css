@@ -1,0 +1,41 @@
+.box {
+  background: var(--surface);
+  border-left: 3px solid var(--accent-skills);
+  border-radius: 0 6px 6px 0;
+  padding: 1.25rem 1.25rem 1rem;
+  margin: 1.5rem 0;
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 500;
+  margin: 0 0 0.75rem;
+  color: var(--text);
+}
+
+.body {
+  font-size: 0.9rem;
+  line-height: 1.7;
+  color: var(--text);
+  margin: 0 0 0.75rem;
+}
+
+.children {
+  margin: 1rem 0;
+}
+
+.meta {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  font-size: 0.82rem;
+  color: var(--muted);
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+  margin-top: 0.75rem;
+}
+
+.meta strong {
+  font-weight: 500;
+  color: var(--text);
+}

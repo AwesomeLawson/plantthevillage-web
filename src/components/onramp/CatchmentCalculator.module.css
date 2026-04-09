@@ -1,0 +1,83 @@
+.calculator {
+  background: rgba(29, 158, 117, 0.06);
+  border: 1px solid rgba(29, 158, 117, 0.25);
+  border-radius: 8px;
+  padding: 1.25rem 1.25rem 1rem;
+  margin: 1rem 0;
+}
+
+.heading {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--accent-skills);
+  margin: 0 0 1rem;
+}
+
+.inputs {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+  margin-bottom: 1.25rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  cursor: pointer;
+}
+
+.fieldLabel {
+  font-size: 0.85rem;
+  color: var(--text);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.value {
+  font-weight: 500;
+  color: var(--accent-skills);
+  font-size: 0.88rem;
+}
+
+.range {
+  width: 100%;
+  accent-color: var(--accent-skills);
+  cursor: pointer;
+}
+
+.rangeHints {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.result {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  background: var(--accent-skills);
+  color: #fff;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.resultLabel {
+  font-size: 0.82rem;
+  opacity: 0.85;
+}
+
+.resultValue {
+  font-size: 1.35rem;
+  font-weight: 500;
+}
+
+.note {
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.5;
+}

@@ -1,10 +1,27 @@
 :root {
   --background: #faf9f6;
-  --foreground: #1a1a1a;
-  --accent: #3d6b35;
-  --accent-light: #e8f0e6;
-  --muted: #6b6b6b;
+  --foreground: #1c1c1c;
+  --muted: #5a5a5a;
   --border: #e0ddd8;
+  --accent: #3d6b35;
+
+  --nav-bg: #1c2b1a;
+  --nav-text: #f0ece4;
+  --nav-muted: #8fa887;
+  --nav-border: rgba(0, 0, 0, 0.2);
+  --nav-hover: rgba(255, 255, 255, 0.07);
+
+  --font-display: var(--font-playfair);
+  --font-body: var(--font-garamond);
+  --font-sans: var(--font-inter);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
 }
 
 html,
@@ -14,18 +31,13 @@ body {
 }
 
 body {
-  color: var(--foreground);
   background: var(--background);
-  font-family: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  color: var(--foreground);
+  font-family: var(--font-body), Georgia, 'Times New Roman', serif;
+  font-size: 1.125rem;
+  line-height: 1.8;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  line-height: 1.7;
-}
-
-* {
-  box-sizing: border-box;
-  padding: 0;
-  margin: 0;
 }
 
 a {
@@ -35,5 +47,5 @@ a {
 }
 
 a:hover {
-  color: var(--foreground);
+  opacity: 0.75;
 }
